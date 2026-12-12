@@ -14,9 +14,13 @@ Merged pull requests over the last 12 months, grouped by upstream organization. 
 | [Microsoft](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ASainath-Reddy7+user%3Amicrosoft+user%3AAzure&type=pullrequests) | 4 |
 | [mcp-memory-service](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ASainath-Reddy7+user%3Adoobidoo&type=pullrequests) | 3 |
 | [mcp-audit](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ASainath-Reddy7+user%3Aadudley78&type=pullrequests) | 2 |
+| [EasyOCR](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ASainath-Reddy7+user%3AJaidedAI&type=pullrequests) | 1 |
 | [fast-collections](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ASainath-Reddy7+user%3Afast-collections&type=pullrequests) | 1 |
 | [Meta](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ASainath-Reddy7+user%3Ameta&type=pullrequests) | 1 |
-| **Total** | **11** |
+| [NVIDIA](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ASainath-Reddy7+user%3Anvidia&type=pullrequests) | 1 |
+| [Ray](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ASainath-Reddy7+user%3Aray-project&type=pullrequests) | 1 |
+| [telegram-bot-dumper](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ASainath-Reddy7+user%3Asoxoj&type=pullrequests) | 1 |
+| **Total** | **15** |
 <!-- OSS_CONTRIBUTIONS_END -->
 
 ## Selected Projects

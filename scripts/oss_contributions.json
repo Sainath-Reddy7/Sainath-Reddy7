@@ -8,27 +8,66 @@
   "groups": [
     {
       "display": "Microsoft",
-      "owners": ["microsoft", "Azure"],
+      "owners": [
+        "microsoft",
+        "Azure"
+      ],
       "note": "PyRIT; Azure kept because PyRIT historically lived at Azure/PyRIT"
     },
     {
       "display": "Meta",
-      "owners": ["meta"],
+      "owners": [
+        "meta"
+      ],
       "note": "astryx lives under Meta's github.com/meta organization"
     },
     {
+      "display": "NVIDIA",
+      "owners": [
+        "nvidia"
+      ],
+      "note": "cuda-python (#3359); garak pending review"
+    },
+    {
+      "display": "Ray",
+      "owners": [
+        "ray-project"
+      ],
+      "note": "ray-project/ray #67738"
+    },
+    {
       "display": "mcp-memory-service",
-      "owners": ["doobidoo"],
+      "owners": [
+        "doobidoo"
+      ],
       "note": "upstream repository is doobidoo/mcp-memory-service"
     },
     {
       "display": "mcp-audit",
-      "owners": ["adudley78"],
+      "owners": [
+        "adudley78"
+      ],
       "note": "upstream repository is adudley78/mcp-audit"
     },
     {
       "display": "fast-collections",
-      "owners": ["fast-collections"]
+      "owners": [
+        "fast-collections"
+      ]
+    },
+    {
+      "display": "telegram-bot-dumper",
+      "owners": [
+        "soxoj"
+      ],
+      "note": "soxoj/telegram-bot-dumper #82"
+    },
+    {
+      "display": "EasyOCR",
+      "owners": [
+        "JaidedAI"
+      ],
+      "note": "JaidedAI/EasyOCR #1464"
     }
   ],
   "exclude_owners": [
